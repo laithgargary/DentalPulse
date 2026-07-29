@@ -1,0 +1,1 @@
+https://dxhsshdjzhaybkhwjyxt.supabase.co/rest/v1/sb_publishable_PdDS6rJWLd-s2ADxNiA-ew_XBvcM3so
