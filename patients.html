@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Patients - Dental Pulse</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="login-box">
+
+<h1>👤 Patients</h1>
+
+<p>Patient Management</p>
+
+<input type="text" placeholder="Patient Name">
+
+<input type="text" placeholder="Phone Number">
+
+<input type="number" placeholder="Age">
+
+<input type="text" placeholder="Gender">
+
+<textarea
+placeholder="Treatment Plan"
+style="width:100%;height:100px;padding:10px;border-radius:8px;border:1px solid #ccc;margin-top:10px;">
+</textarea>
+
+<button>Add Patient</button>
+
+<button onclick="location.href='dashboard.html'">
+⬅ Back
+</button>
+
+</div>
+
+<body>
+
+<div class="login-box">
+
+<h1>👤 Patients</h1>
+
+<p>Patient Management</p>
+
+<input id="patient_name" type="text" placeholder="Patient Name">
+
+<input id="phone" type="text" placeholder="Phone Number">
+
+<input id="age" type="number" placeholder="Age">
+
+<input id="gender" type="text" placeholder="Gender">
+
+<textarea
+id="treatment_plan"
+placeholder="Treatment Plan"
+style="width:100%;height:100px;padding:10px;border-radius:8px;border:1px solid #ccc;margin-top:10px;">
+</textarea>
+
+<button onclick="addPatient()">Add Patient</button>
+
+<button onclick="location.href='dashboard.html'">
+⬅ Back
+</button>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js"></script>
+<script src="patients.js"></script>
+
+</body>
+</html>
