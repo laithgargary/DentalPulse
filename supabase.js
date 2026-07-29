@@ -1,1 +1,5 @@
-https://dxhsshdjzhaybkhwjyxt.supabase.co/rest/v1/sb_publishable_PdDS6rJWLd-s2ADxNiA-ew_XBvcM3so
+const supabaseUrl = "https://krpynnfvvcpccrhdedhv.supabase.co";
+
+const supabaseKey = "sb_publishable_m8VfR1M8IPRfcx627C1JuQ_joQPix5r";
+
+const supabase = window.supabase.createClient(supabaseUrl, supabaseKey);
